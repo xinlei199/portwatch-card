@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T15:57:41.977Z",
- "builtAt": "2026-11-29T18:19:18.308Z",
+ "updatedAt": "2026-11-29T21:59:39.484Z",
+ "builtAt": "2026-11-30T00:48:54.820Z",
  "top": {
   "name": "VIctory-NVIDIA",
   "score": 90,
@@ -10,6 +10,13 @@
  },
  "top3": 88.9,
  "news": [
+  {
+   "date": "2026-11-29",
+   "categoryZh": "Lab",
+   "titleZh": "PortWatch Lab现已上线：亲自测试《GTA VI》的PC版本",
+   "dekZh": "在您自己的电脑上运行一个版本，报告运行情况，并帮助我们建立社区评分，从 VIctory-NVIDIA 和 DexNom 开始。",
+   "link": "https://portwatch-vi.xyz/news/2026-11-29-portwatch-lab"
+  },
   {
    "date": "2026-11-27",
    "categoryZh": "下架",
@@ -23,13 +30,6 @@
    "titleZh": "独家消息：《GTA VI》多人模式已在PC上运行",
    "dekZh": "TeK的团队在CGBJ版本的私有分支上实现了玩家、车辆和近距离语音聊天功能，帧率稳定在25至30帧/秒。PortWatch已核实该视频真实无误。",
    "link": "https://portwatch-vi.xyz/news/2026-11-26-multiplayer-running"
-  },
-  {
-   "date": "2026-11-25",
-   "categoryZh": "移植进展",
-   "titleZh": "我们已经看到了 Belobug 的 AMD 配置，它遥遥领先。",
-   "dekZh": "在全 AMD 平台的电脑上，《GTA VI》的开放世界看起来接近零售版游戏，并且可以完成任务。它的运行帧率为约3 fps，但我们在榜单上追踪的其他任何东西看起来都不像它。",
-   "link": "https://portwatch-vi.xyz/news/2026-11-25-belobug-way-ahead"
   }
  ],
  "exe": {
