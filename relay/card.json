@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T13:14:23.661Z",
- "builtAt": "2026-12-06T13:57:49.934Z",
+ "updatedAt": "2026-12-06T19:08:09.022Z",
+ "builtAt": "2026-12-06T21:52:54.908Z",
  "top": {
   "name": "CGBJ",
   "score": 89.6,
@@ -10,6 +10,13 @@
  },
  "top3": 87.2,
  "news": [
+  {
+   "date": "2026-12-06",
+   "categoryZh": "Lab",
+   "titleZh": "PortWatch新功能：帧率估算器、重新绘制的统计数据和玩家主页",
+   "dekZh": "了解每个《GTA VI》配置在您自己的电脑上应如何运行，直接在配置卡中查看任何配置的统计数据，并一目了然地了解性能对比。",
+   "link": "https://portwatch-vi.xyz/news/2026-12-06-fps-estimator-stats-redesign"
+  },
   {
    "date": "2026-12-01",
    "categoryZh": "下架",
@@ -23,13 +30,6 @@
    "titleZh": "PortWatch Lab现已上线：亲自测试《GTA VI》的PC版本",
    "dekZh": "在您自己的电脑上运行一个版本，报告运行情况，并帮助我们建立社区评分，从 VIctory-NVIDIA 和 DexNom 开始。",
    "link": "https://portwatch-vi.xyz/news/2026-11-29-portwatch-lab"
-  },
-  {
-   "date": "2026-11-27",
-   "categoryZh": "下架",
-   "titleZh": "独家报道：GitHub因违反服务条款而删除了Belobug的《GTA VI》版本",
-   "dekZh": "我们排行榜上评分最高的版本背后的代码仓库和 GitHub 账户已不复存在。PortWatch已确认，GitHub因其违反服务条款而将其移除。",
-   "link": "https://portwatch-vi.xyz/news/2026-11-27-belobug-dmca"
   }
  ],
  "exe": {
