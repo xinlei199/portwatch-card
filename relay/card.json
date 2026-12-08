@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T01:32:10.336Z",
- "builtAt": "2026-12-08T03:49:05.011Z",
+ "updatedAt": "2026-12-08T13:33:41.755Z",
+ "builtAt": "2026-12-08T15:29:12.688Z",
  "top": {
   "name": "CGBJ",
   "score": 89.6,
@@ -10,6 +10,13 @@
  },
  "top3": 87.2,
  "news": [
+  {
+   "date": "2026-12-08",
+   "categoryZh": "Mods",
+   "titleZh": "PortWatch新内容：《GTA VI》MOD目录，已在移植版上测试",
+   "dekZh": "启动器、模组菜单、多人游戏等功能尽在一处，测试人员会说明每个模组实际适用于哪些版本。",
+   "link": "https://portwatch-vi.xyz/news/2026-12-08-mods-catalogue"
+  },
   {
    "date": "2026-12-06",
    "categoryZh": "Lab",
@@ -23,13 +30,6 @@
    "titleZh": "Take-Two通过11份新的DMCA通知下架VIctory及其衍生版本",
    "dekZh": "GitHub已于周二晚间禁用VIctory、VIctory-NVIDIA、hyphennn的victory-fork及其衍生网络，共计约7900个代码仓库。",
    "link": "https://portwatch-vi.xyz/news/2026-12-01-take-two-dmca-victory"
-  },
-  {
-   "date": "2026-11-29",
-   "categoryZh": "Lab",
-   "titleZh": "PortWatch Lab现已上线：亲自测试《GTA VI》的PC版本",
-   "dekZh": "在您自己的电脑上运行一个版本，报告运行情况，并帮助我们建立社区评分，从 VIctory-NVIDIA 和 DexNom 开始。",
-   "link": "https://portwatch-vi.xyz/news/2026-11-29-portwatch-lab"
   }
  ],
  "exe": {
