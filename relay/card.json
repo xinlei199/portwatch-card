@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11T08:04:32.030Z",
- "builtAt": "2026-12-11T10:38:18.587Z",
+ "updatedAt": "2026-12-12T03:17:29.468Z",
+ "builtAt": "2026-12-12T03:45:26.964Z",
  "top": {
   "name": "CGBJ",
   "score": 89.6,
@@ -10,6 +10,13 @@
  },
  "top3": 87.2,
  "news": [
+  {
+   "date": "2026-12-11",
+   "categoryZh": "下架",
+   "titleZh": "Take-Two 通过 Cloudflare 通知将 GTA VI 移植版打击行动扩展到 GitHub 之外",
+   "dekZh": "LarpCity PC移植版的所有者表示，Take-Two向Cloudflare发送了一份DMCA通知，其中提到了该项目的自托管代码仓库。",
+   "link": "https://portwatch-vi.xyz/news/2026-12-11-take-two-takes-its-gta-vi-port-crackdown"
+  },
   {
    "date": "2026-12-08",
    "categoryZh": "Mods",
@@ -23,13 +30,6 @@
    "titleZh": "PortWatch新功能：帧率估算器、重新绘制的统计数据和玩家主页",
    "dekZh": "了解每个《GTA VI》配置在您自己的电脑上应如何运行，直接在配置卡中查看任何配置的统计数据，并一目了然地了解性能对比。",
    "link": "https://portwatch-vi.xyz/news/2026-12-06-fps-estimator-stats-redesign"
-  },
-  {
-   "date": "2026-12-01",
-   "categoryZh": "下架",
-   "titleZh": "Take-Two通过11份新的DMCA通知下架VIctory及其衍生版本",
-   "dekZh": "GitHub已于周二晚间禁用VIctory、VIctory-NVIDIA、hyphennn的victory-fork及其衍生网络，共计约7900个代码仓库。",
-   "link": "https://portwatch-vi.xyz/news/2026-12-01-take-two-dmca-victory"
   }
  ],
  "exe": {
