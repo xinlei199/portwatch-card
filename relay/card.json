@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T06:17:29.876Z",
- "builtAt": "2026-12-28T08:53:09.571Z",
+ "updatedAt": "2026-12-28T18:17:04.024Z",
+ "builtAt": "2026-12-28T20:00:04.056Z",
  "top": {
   "name": "CGBJ",
   "score": 89.6,
@@ -10,6 +10,13 @@
  },
  "top3": 87.2,
  "news": [
+  {
+   "date": "2026-12-28",
+   "categoryZh": "Multiplayer",
+   "titleZh": "PortWatch新功能：所有《GTA VI》多人游戏服务器尽在一份实时列表中",
+   "dekZh": "五种多人游戏模式，一个服务器浏览器：看看现在谁在玩，找到合适的服务器并加入。",
+   "link": "https://portwatch-vi.xyz/news/2026-12-28-multiplayer-server-browser"
+  },
   {
    "date": "2026-12-11",
    "categoryZh": "下架",
@@ -23,13 +30,6 @@
    "titleZh": "PortWatch新内容：《GTA VI》MOD目录，已在移植版上测试",
    "dekZh": "启动器、模组菜单、多人游戏等功能尽在一处，测试人员会说明每个模组实际适用于哪些版本。",
    "link": "https://portwatch-vi.xyz/news/2026-12-08-mods-catalogue"
-  },
-  {
-   "date": "2026-12-06",
-   "categoryZh": "Lab",
-   "titleZh": "PortWatch新功能：帧率估算器、重新绘制的统计数据和玩家主页",
-   "dekZh": "了解每个《GTA VI》配置在您自己的电脑上应如何运行，直接在配置卡中查看任何配置的统计数据，并一目了然地了解性能对比。",
-   "link": "https://portwatch-vi.xyz/news/2026-12-06-fps-estimator-stats-redesign"
   }
  ],
  "exe": {
